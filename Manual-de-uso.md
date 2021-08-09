@@ -81,6 +81,44 @@ En el archivo descargado se incluyen tres lineas de ejemplo.
 
 ### 3) FBL1N.xlsx
 
+Se completa con datos de SAP, utilizando la transacción FBL1N para periodo y proveedores a presentar, e incorporando al layout las siguientes columnas:
 
+1. Acreedor
+1. Nro Documento
+1. Clase de documento
+1. Referencia
+1. Fecha de documento
+1. Importe en moneda local
+1. Moneda local
+1. Vencimiento neto
+1. Fecha compensación
+1. Bloqueo de pago
+1. Fe.contabilización
+1. División
+1. Texto cab.documento
+1. Texto
+1. Doc.compensación
+1. Clave de referencia
 
+La mayor parte de las mismas surgen del layout por defecto, pero verificar que se descargan todas antes de volcar la información al archivo.
 
+Descargada la FBL1N con las columnas detalladas, se pegan los datos descargados al excel FILES/FBL1N.xlsx
+
+## Uso de archivos .py
+
+Luego de seguir los pasos de parametrización de archivos y carpetas, sigue ejecutar los archivos python que automatizan:
+
+* Búsqueda de pdf de documentos comerciales en carpetas del disco compartido.
+* Creación de carpetas legajo con ordenes de pago y documentos comerciales en formato pdf.
+* Unificación de archivos pdf en uno solo para presentación.
+* Renombre de archivos con nomenclatura correspondiente para presentación por SARI.
+
+### _ejecución_ de archivos python
+
+En caso de haber instalado correctamente python en el sistema, los archivos con extensión .py descargados deben figurar con un ícono asi 👉 <img src="https://icon-library.com/images/python-file-icon/python-file-icon-29.jpg" height="25px" width="25px">
+
+Los archivos .py se ejecutan haciendo doble click sobre ellos. Esto abre una pantalla negra y corre las instrucciones indicadas en el archivo, al finalizar se cierra automáticamente.
+
+De ahora en adelante cuando se hable de "ejecutar" un archivo .py se habla de hacer doble click sobre este.
+
+### 4) facturas.py

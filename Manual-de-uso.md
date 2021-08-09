@@ -121,4 +121,58 @@ Los archivos .py se ejecutan haciendo doble click sobre ellos. Esto abre una pan
 
 De ahora en adelante cuando se hable de "ejecutar" un archivo .py se habla de hacer doble click sobre este.
 
-### 4) facturas.py
+### 4) OP.py
+
+1. Ejecutar el archivo OP.py
+
+Crea un árbol de directorios con el siguiente esquema:
+
+<ul>
+<li>Output/</li>
+<ul>
+    <li>Codigo de proyecto 1/</li>
+    <ul>
+        <li>Orden de pago 1/</li>
+        <ul>
+            <li>ordenDePago1.pdf</li>
+        </ul>
+        <li>Orden de pago 2/</li>
+        <ul>
+            <li>ordenDePago2.pdf</li>
+        </ul>
+    </ul>
+    <li>Codigo ## de proyecto 2/</li>
+    <ul>
+        <li>Orden de pago 1/</li>
+        <ul>
+            <li>ordenDePago1.pdf</li>
+        </ul>
+        <li>Orden de pago 2/</li>
+        <ul>
+            <li>ordenDePago2.pdf</li>
+        </ul>
+    </ul>
+</ul>
+
+### 5) facturas.py
+
+1. Ejecutar el archivo facturas.py
+
+Agrega los archivos pdf de documentos comerciales que se encuentran en el disco compartido a las carpetas creadas en el punto 4).
+
+Crea el archivo docs_pdf_sin_asociar.xlsx que detalla los documentos que no tienen pdf asociado.
+
+### 6) pdf_merger.py
+
+Luego de haber completado las carpetas con archivos pdf faltantes (no digitalizados y certificaciones/remitos):
+
+1. Ejecutar el archivo pdf_merger.py
+
+Crea el archivo Binder1.pdf en cada carpeta creada en el punto 4) con la unión de los pdf presentes en la carpeta al momento de la ejecución.
+
+### 7) cambio_nombre.py
+
+1. Ejecutar el archivo cambio_nombre.py
+1. Ingresar la ruta a la carpeta dentro de Output a renombrar. Ej: Output\COD_PROY_1
+
+El programa genera la carpeta Output\COD_PROY_1\Renombrados donde se encuentran los archivos unificados con al nomenclatura correspondiente.
